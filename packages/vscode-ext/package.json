@@ -147,7 +147,7 @@
   },
   "devDependencies": {
     "@gianfa/redactor-core": "workspace:*",
-    "@types/vscode": "^1.90.0",
+    "@types/vscode": "^1.118.0",
     "@vscode/vsce": "3.7.1",
     "tsup": "^8.5.1",
     "typescript": "^5.9.3"
